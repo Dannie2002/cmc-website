@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+/* Custom font: Colmeak */
+@font-face {
+  font-family: 'Colmeak';
+  src: url('./assets/fonts/Colmeak.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.heading {
+  font-family: 'Colmeak', sans-serif;
+}
+
+
+
+
+
+
